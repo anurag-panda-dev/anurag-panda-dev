@@ -30,6 +30,9 @@
   <a href="https://music.youtube.com/playlist?list=PLIOOd6bOz-cp-f1eD1u5Hol4e9xISkfPa&si=ysExX2F5yQ0ho8Hm" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/YouTube_Music-FF0000?style=for-the-badge&logo=youtubemusic&logoColor=white" alt="YouTube Music" /></a>
 </p>
 
+<div align="center">
+  <a href="https://www.buymeacoffee.com/anuragpanda" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+</div>
 ---
 
 ## 📌 Executive Summary & Focus Areas
